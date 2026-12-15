@@ -1,0 +1,24 @@
+name: 反馈失效频道
+description: 请写明发现日期和情况，例如频道已转为私密、改名或页面无法访问。
+title: "[反馈失效频道] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请提供目录中已失效的 Nodegram 频道详情链接。
+
+        Issue 对所有人公开。请勿上传私密邀请链接、个人联系方式、登录凭据或未经授权的材料。
+  - type: input
+    id: channel
+    attributes:
+      label: Nodegram 详情链接
+      placeholder: https://nodegram.cc/channel/username
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 失效情况
+      description: 请写明发现日期和情况，例如频道已转为私密、改名或页面无法访问。
+    validations:
+      required: true

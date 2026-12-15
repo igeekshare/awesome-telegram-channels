@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 推荐公开频道（首选）
+    url: https://nodegram.cc/submit
+    about: 在 Nodegram 预览并提交公开频道。通过审核且符合精选条件后，频道有机会出现在目录中。
+  - name: 权利与隐私问题
+    url: https://nodegram.cc/about
+    about: 请通过官网联系方式私下反馈，避免在公开 Issue 留下个人信息。

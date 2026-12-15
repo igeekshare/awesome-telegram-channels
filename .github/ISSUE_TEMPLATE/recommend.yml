@@ -1,0 +1,24 @@
+name: 推荐公开频道
+description: 介绍频道的主题、受众和推荐原因。请勿粘贴帖子全文。
+title: "[推荐公开频道] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请优先通过 [Nodegram 官网](https://nodegram.cc/submit) 提交。若无法完成提交，可在此推荐一个公开频道。
+
+        Issue 对所有人公开。请勿上传私密邀请链接、个人联系方式、登录凭据或未经授权的材料。
+  - type: input
+    id: channel
+    attributes:
+      label: 公开频道链接
+      placeholder: https://t.me/username
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 推荐理由
+      description: 介绍频道的主题、受众和推荐原因。请勿粘贴帖子全文。
+    validations:
+      required: true
