@@ -15,7 +15,7 @@
 
 **462** eligible channels · **11** categories · **6,529,551** total subscriptions · **158** distinct channels shown
 
-Latest profile update **2026-12-15 16:50:19** (UTC+8). Individual channels refresh at different times.
+Latest profile update **2026-12-15 16:55:11** (UTC+8). Individual channels refresh at different times.
 
 <a id="index"></a>
 
@@ -104,7 +104,7 @@ Latest profile update **2026-12-15 16:50:19** (UTC+8). Individual channels refre
 | 1. [⧉绝世唐门🎖ᴴᴰ 🜏 ⩔](https://nodegram.cc/channel/aitangmen) | 4,213 | +51 | +303 | 32.73% | 跟着三哥走，吃喝玩乐啥都有&#33; |
 | 2. [星梦博客](https://nodegram.cc/channel/stardreamblog) | 2,250 | +10 | +60 | 39.96% | 不必为自己渺小羞愧，星星虽微弱，也能独自点亮夜空 |
 | 3. [Cat Ch.](https://nodegram.cc/channel/usr_bin_cat) | 2,290 | 0 | +61 | 42.31% | 不理性 不客观 不中立 想到什么写什么，就酱。 |
-| 4. [Gary Playa](https://nodegram.cc/channel/garyplaya) | 5,140 | +10 | +25 | 11.83% | 你在火人节现场，踏出帐篷的那一刻，其实你什么都不需要 |
+| 4. [Gary Playa](https://nodegram.cc/channel/garyplaya) | 5,140 | 0 | +25 | 11.89% | 你在火人节现场，踏出帐篷的那一刻，其实你什么都不需要 |
 | 5. [VPS实时补货监控｜6神](https://nodegram.cc/channel/vps_soso) | 6,330 | 0 | +30 | 40.82% | ▸ 搬瓦工 / DMIT / GoMami / 家宽 库存与特价雷达 |
 | 6. [Bilibili Android Apk w/ HD](https://nodegram.cc/channel/bilibili_apk) | 4,182 | +4 | +4 | 36.23% | ➢ arm64-v8a 正式版及 HD 安装包抓取频道 &#40;每二十分钟检查一次&#41; &#42;以及b站里一些弱智见闻 |
 | 7. [资源杂货铺-遇到的好资源就分享一下吧！](https://nodegram.cc/channel/yzzysharinga) | 2,220 | 0 | +34 | 17.30% | 一周年，优质的资源分享频道&#126;&#126;&#126; |
@@ -377,4 +377,4 @@ A channel may appear on several charts and in only one category. Each category f
 
 The [MIT License](LICENSE) covers only the original generator and its tests. Rights to the Nodegram brand are reserved separately. Third-party channel names, excerpts and marks belong to their respective rights holders. Listing does not imply endorsement. See [content and brand rights](CONTRIBUTING.md#rights).
 
-<!-- nodegram-v1 {"updatedAt":"2026-12-15T08:50:19.090Z","total":462,"subscriptions":6529551,"unique":158,"boards":[10,10,10,10,10],"categories":[["ai",27,15],["tech",117,15],["invest",12,12],["growth",2,2],["dev",21,15],["design",12,12],["news",29,15],["lifestyle",145,15],["education",14,12],["resources",68,15],["web3",15,15]]} -->
+<!-- nodegram-v1 {"updatedAt":"2026-12-15T08:55:11.989Z","total":462,"subscriptions":6529551,"unique":158,"boards":[10,10,10,10,10],"categories":[["ai",27,15],["tech",117,15],["invest",12,12],["growth",2,2],["dev",21,15],["design",12,12],["news",29,15],["lifestyle",145,15],["education",14,12],["resources",68,15],["web3",15,15]]} -->
